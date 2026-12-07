@@ -1,0 +1,17 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Tatya's Pocket Helper RP",
+    "description": "Textures for Tatya's Compass.",
+    "uuid": "a8d36f52-0c4e-4b19-93a7-5e1f7c2d8b64",
+    "version": [0, 1, 0],
+    "min_engine_version": [1, 20, 50]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "f07b5d21-93c8-4e6a-a1d4-8b2c6e9f3a05",
+      "version": [0, 1, 0]
+    }
+  ]
+}
